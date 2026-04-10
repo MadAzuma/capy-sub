@@ -1,0 +1,18 @@
+{
+  "name": "capy-3d-world-viewer",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1",
+    "vite": "^7.1.7"
+  }
+}
