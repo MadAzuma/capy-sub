@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="%23101816"/><text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" font-size="34" fill="%237dff9b">C</text></svg>'
+    />
     <title>Capy 3D World</title>
     <script type="module" src="/src/main.js"></script>
   </head>
@@ -10,7 +14,11 @@
     <div id="app">
       <canvas class="scene"></canvas>
       <aside class="control-panel" aria-label="Capy controls">
-        <div class="panel-header">Adjust <span aria-hidden="true">▼</span></div>
+        <div class="panel-header">Adjust <span aria-hidden="true">&#9662;</span></div>
+        <div class="map-toggle" role="group" aria-label="Map toggle">
+          <button class="map-button is-active" type="button" data-map-id="station">Station</button>
+          <button class="map-button" type="button" data-map-id="town">Town</button>
+        </div>
 
         <label class="control-row">
           <span class="control-label">Scale:</span>
