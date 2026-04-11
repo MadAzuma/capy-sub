@@ -54,7 +54,7 @@ const MAP_CONFIGS = {
   town: {
     id: "town",
     label: "Town",
-    asset: "/capytown.glb",
+    asset: "/capytown_compressed.glb",
     skyAsset: "/capy_sky.png",
     skyRepeat: new THREE.Vector2(1.4, 1),
     skyClampY: true,
